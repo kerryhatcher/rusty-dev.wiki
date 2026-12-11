@@ -4,7 +4,7 @@
 
 Status: open. Six comments (2026-12-04) hold the evidence; the guides hold the checked text.
 
-The free documents behind these references are archived byte-identical in the repository at `docs/sources/`, with sha256 and licence basis per file (PR #154): NIAP SKPP and OSPP, FAA AC 20-193 and CAST-32A, NIST SP 800-218, SP 800-193 and FIPS 140-3. FHS 3.0 is not there yet: both its PDF and HTML answered with an Anubis bot check on 2026-12-11.
+The free documents behind these references are archived byte-identical in the repository at `docs/sources/`, with sha256 and licence basis per file (merged in #154): NIAP SKPP and OSPP, FAA AC 20-193, NIST SP 800-218, SP 800-193 and FIPS 140-3. Two are not there. FHS 3.0 answered with an Anubis bot check on both its PDF and HTML. CAST-32A is a Certification Authorities Software Team paper that says authorities from several regions coordinated it and that it is not official policy, so it has no US Government work basis.
 
 ## Unverified items → source text in this repo
 
