@@ -14,7 +14,9 @@ Status: open. Three comments (2026-12-04) record partial reads; none of them add
 | FAA AC 20-148 | `safety-critical.md:133` | Read (2004-12-07, "Reusable Software Components"); deliberately not expanded because it is not Rust-specific. |
 | Ferrocene IEC 61508 SIL 3 (compiler) and IEC 62304 Class C | `safety-critical.md:65`, `safety-critical.md:71-75` | Marketing pages claim SIL 3 / Class C; the technical qualification plan and safety manual say IEC 61508 "class T3" and no IEC 62304 class. The guide states the discrepancy and does not adopt the higher claims. |
 | MISRA C:2025 Addendum 6: exact title and publication date | `safety-critical.md:35` | Listed as "MISRA C:2025 – Addendum 6 (MISRA C:2025 ADD6)"; the long title in #40 was not found on the publisher page; no publication date shown. Gap at `safety-critical.md:153-154`. |
-| Sector mapping: IEC 62304, IEC 61508, ISO 26262, ISO 21448, DO-178C/330/332/333, NPR 7150.2, ECSS-E-ST-40C, ASPICE 4.0, SEooC (ISO 26262 Part 10) | gap list only: `safety-critical.md:151-152` | Not attempted. No mapping text, no SEooC text, no DO-330 text in the repo. |
+| Sector mapping: IEC 62304, IEC 61508, ISO 26262, ISO 21448, DO-178C/330/332/333, NPR 7150.2, ECSS-E-ST-40C, ASPICE 4.0, SEooC (ISO 26262 Part 10) | gap list only: `safety-critical.md:151-152` | Not attempted. No mapping text and no SEooC text in the repo. |
+| RTCA DO-330 (software tool qualification considerations) | none | `safety-critical.md:18` tells readers to plan tool qualification, but the standard's text, date and scope appear nowhere. Added to #74 on 2026-12-11. |
+| NIAP Separation Kernel Protection Profile (SKPP) | none | Asked for in #41 (closed). The NIAP OSPP landed at `enterprise-readiness.md:200-203`; SKPP is in no guide. Added to #74 on 2026-12-11. |
 | Safety-Critical Rust Consortium guidelines | `safety-critical.md:37` | Identity, docs version 0.1 and repo link only; guideline text not reviewed. |
 | ESA libCSP case study | none | `libcsp`/`libCSP` does not occur in any tracked Markdown; the issue comment records that the GitHub repo resolves but no ESA case study was found. |
 
