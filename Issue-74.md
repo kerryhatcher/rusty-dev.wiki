@@ -16,7 +16,7 @@ Status: open. Three comments (2026-12-04) record partial reads; none of them add
 | MISRA C:2025 Addendum 6: exact title and publication date | `safety-critical.md:35` | Listed as "MISRA C:2025 – Addendum 6 (MISRA C:2025 ADD6)"; the long title in #40 was not found on the publisher page; no publication date shown. Gap at `safety-critical.md:153-154`. |
 | Sector mapping: IEC 62304, IEC 61508, ISO 26262, ISO 21448, DO-178C/330/332/333, NPR 7150.2, ECSS-E-ST-40C, ASPICE 4.0, SEooC (ISO 26262 Part 10) | gap list only: `safety-critical.md:151-152` | Not attempted. No mapping text and no SEooC text in the repo. |
 | RTCA DO-330 (software tool qualification considerations) | none | `safety-critical.md:18` tells readers to plan tool qualification, but the standard's text, date and scope appear nowhere. Added to #74 on 2026-12-11. |
-| NIAP Separation Kernel Protection Profile (SKPP) | none | Asked for in #41 (closed). The NIAP OSPP landed at `enterprise-readiness.md:200-203`; SKPP is in no guide. Added to #74 on 2026-12-11. |
+| NIAP Separation Kernel Protection Profile (SKPP) | none | Verified 2026-12-11: `PP_SKPP_HR_V1.03`, "U.S. Government Protection Profile for Separation Kernels in Environments Requiring High Robustness, Version 1.03", 2007-06-29, Information Assurance Directorate, 107 pages, sunset 2011-09-01. Still in no guide; its home is beside the OSPP at `enterprise-readiness.md:200-203`. |
 | Safety-Critical Rust Consortium guidelines | `safety-critical.md:37` | Identity, docs version 0.1 and repo link only; guideline text not reviewed. |
 | ESA libCSP case study | none | `libcsp`/`libCSP` does not occur in any tracked Markdown; the issue comment records that the GitHub repo resolves but no ESA case study was found. |
 
@@ -28,7 +28,8 @@ The issue comments hold the evidence, not the guide:
 - JA1020: SAE Functional Safety Committee, Automotive, issued 2026-03-24 on sae.org (2026-03-25 on saemobilus per the later #78 comment), 44 pages, DOI 10.4271/JA1020_202603; abstract read, document not.
 - SCRC: https://coding-guidelines.arewesafetycriticalyet.org/, docs version 0.1, repo `rustfoundation/safety-critical-rust-coding-guidelines`.
 - Ferrocene safety manual (dev preview): ISO 26262:2018 ASIL D / TCL 3, IEC 61508:2010 T3, EN 50716:2023 T3, IEC 62304:2006+AMD1:2015 with no class; library ASIL B / SIL 2.
+- SKPP: NIAP catalog id 65, short name `PP_SKPP_HR_V1.03`, title page reads "U.S. Government Protection Profile for Separation Kernels in Environments Requiring High Robustness, Version 1.03", Information Assurance Directorate, 29 June 2007, 107 pages. Profile date 2007-06-29, sunset 2011-09-01. The catalog page is a JS app; the public data is `/api/protection-profile/get_pp_by_id/?pp_id=65` and the document is `file_id=10241`.
 
 ## Constraint for anyone closing this
 
-Adding a checked item means editing `safety-critical.md`: put the read fact in "Standards and guidance checked against publisher pages" (`safety-critical.md:115-141`) and delete the matching bullet from "Not covered yet" (`safety-critical.md:143-155`). Do not restate a document's requirements from memory; the section header says it does not summarize them.
+Adding a checked item means editing `safety-critical.md`: put the read fact in "Standards and guidance checked against publisher pages" (`safety-critical.md:115-141`) and delete the matching bullet from "Not covered yet" (`safety-critical.md:143-155`). The exception is a certification profile: SKPP belongs in `enterprise-readiness.md` beside the NIAP OSPP, not in the safety guide. Do not restate a document's requirements from memory; the section header says it does not summarize them.
