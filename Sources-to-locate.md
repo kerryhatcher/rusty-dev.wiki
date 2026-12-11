@@ -4,7 +4,7 @@ Last checked **2026-12-11**. These sources block work on [#40](https://github.co
 
 A publisher catalog page or preview is **not** the standard. It can confirm identity, date, scope and clause numbers. It cannot support a clause-level statement. The guides get a statement only after someone reads the primary text.
 
-Status: **Located** means a public publisher/catalog/preview URL was found. **Partial** means a public page exists but a requested field is not exposed. **Not found** means no document with that identifier was found.
+Most rows are **located**: a public publisher/catalog/preview URL was found. The "Still needed" column names the part that remains. One row is **not found** (`PS-AIR-21.16-02`). A preview can close an identity/date/scope gap; it cannot close a clause-text gap.
 
 ## How to hand a source over
 
