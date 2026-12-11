@@ -4,6 +4,8 @@
 
 Status: open. Six comments (2026-12-04) hold the evidence; the guides hold the checked text.
 
+The free documents behind these references are archived byte-identical in the repository at `docs/sources/`, with sha256 and licence basis per file (PR #154): NIAP SKPP and OSPP, FAA AC 20-193 and CAST-32A, NIST SP 800-218, SP 800-193 and FIPS 140-3. FHS 3.0 is not there yet: both its PDF and HTML answered with an Anubis bot check on 2026-12-11.
+
 ## Unverified items → source text in this repo
 
 | #78 item | Where the repo already speaks | Gap |
