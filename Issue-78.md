@@ -9,7 +9,7 @@ Status: open. Six comments (2026-12-04) hold the evidence; the guides hold the c
 | #78 item | Where the repo already speaks | Gap |
 |---|---|---|
 | DO-326B / ED-202B approval date | `enterprise-readiness.md:204-209` | Text says ED-202B "October 2024" supersedes ED-202A (June 2014) and that RTCA publishes DO-326B. No approval date is stated, and none should be added until read. |
-| ARINC 653 revisions (Parts 0, 2, 3A, 3B, 4, 5) | `embedded.md:376-380` | Only 653P1-6 is covered; every other part is explicitly marked "not checked here". |
+| ARINC 653 revisions (Parts 0, 2, 3A, 3B, 4, 5) | `embedded.md:376-382` | Only 653P1-6 is covered; every other part is explicitly marked "not checked here". |
 | IEEE 1003.13-2003 status | `embedded.md:353-355` | Existence and PSE51–PSE54 profiles are stated, plus Open Group PSE52/PSE54 certification. The research note's "inactive-reserved since 2021-03-25" is not asserted. |
 | IEEE Std 1003.1-2024 | `embedded.md:347-352` | Dual identity with The Open Group Base Specifications Issue 8, and ISO/IEC/IEEE 9945:2026 (2026-03-18); 9945:2009 (Issue 7) recorded as withdrawn. |
 | VSX-PCTS licence versions and contact | `embedded.md:356-362` | Free for certifying organizations and a twelve-month open-source licence are stated; agreement versions 1.1 / 1.4.OSS are not. The page also records the 2016-vs-2017 product-standard discrepancy. |
@@ -22,9 +22,13 @@ Status: open. Six comments (2026-12-04) hold the evidence; the guides hold the c
 | IEC 62443-4-2:2019 | `enterprise-readiness.md:189-191` | Technical security requirements for IACS components, with Corrigendum 1 (2022). Identity only. |
 | musl `libc-test` | none for the test suite; `packaging.md:50-58` covers musl libc itself | `libc-test` is not cited anywhere. The issue records the old URL 404 and `libc-testsuite` as the live repo, last commit about 14 years old. The guide must decide whether to cite it at all. |
 
-## Conflict to resolve before closing
+## Resolved: ARINC 653P1-6 date
 
-`embedded.md:377` gives ARINC 653P1-6 as "December 16, 2024". The second-pass comment on this issue (2026-12-04T22:57:49Z) reports the SAE ITC page as "DEC 15, 2024 (not Dec 16)". One of the two is wrong; the publisher page is the tiebreaker.
+Checked on 2026-12-11 on the SAE Mobilus catalog page for product code `ARINC653P1-6`: "Publisher SAE Industry Technologies Consortia IA, Published 12/16/2024, Status Current", revision list `ARINC653P1-6 2024-12-16` above `Historical ... ARINC653P1-5 2019-12-23`.
+
+So the guide's date was right and the second-pass comment on this issue (2026-12-04T22:57:49Z, "DEC 15, 2024 (not Dec 16)") was wrong. `embedded.md:376-382` keeps December 16, 2024 and now also records the "Current" status and the Mobilus URL.
+
+`https://www.sae.org/standards/content/653p1_6` still serves a script-only shell with no product data; the Mobilus page is the readable catalog source.
 
 ## Recorded but unconfirmed (do not publish as fact)
 
